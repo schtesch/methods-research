@@ -1,3 +1,4 @@
 /.quarto/
 .vscode/
 **/*.quarto_ipynb
+/docs/
