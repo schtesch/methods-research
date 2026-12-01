@@ -32,21 +32,21 @@ Boundary with A10 meta-epidemiological studies. Both examine applied studies. A9
 :::
 
 ## Typical objectives and corresponding examples
-[Identify available methods](../objectives/1identify-methods.qmd): types of initial data analysis in observational studies.[@Huebner2020hidden]
+[Identify available methods](../objectives/1identify-methods.qmd): types of initial data analysis in observational studies.[@Huebner2020-os]
 
-[Assess methodological practice](../objectives/4assess-practice.qmd): quality and reporting of prediction models for COVID-19;[@Wynants2020prediction] construction and application of directed acyclic graphs in leading medical journals.[@Deng2026construction]
+[Assess methodological practice](../objectives/4assess-practice.qmd): quality and reporting of prediction models for COVID-19;[@Wynants2020-ga] construction and application of directed acyclic graphs in leading medical journals.[@Deng2026-fv]
 
 [Assess needs and priorities for methods research](../objectives/5assess-needs-priorities.qmd): conduct of individual participant-data meta-analysis.[@Seidler2026-uh]
 
 [Evaluate a single method](../objectives/7evaluate-method.qmd): concordance of target trial emulations with benchmark randomized controlled trials.[@Wang2026-bw]
 
-[Develop guidance for understanding and applying methods](../objectives/9guidance-applying.qmd): recommendations for the use of directed acyclic graphs (DAGs);[@Tennant2021use] using the nominal group technique for eliciting survey items.[@Harb2021methodological]
+[Develop guidance for understanding and applying methods](../objectives/9guidance-applying.qmd): recommendations for the use of directed acyclic graphs (DAGs);[@Tennant2021-ri] using the nominal group technique for eliciting survey items.[@Harb2021-bl]
 
 [Develop reporting guidelines](../objectives/10guidance-reporting.qmd): review of observational studies emulating a target trial to inform the TARGET reporting guideline.[@Cashin2025transparent]
 
-[Develop quality assessment instruments](../objectives/11guidance-assessing.qmd): review practice of assessing risk of bias due to missing evidence in systematic reviews to inform risk-of-bias tool.[@Page2023rob-me]
+[Develop quality assessment instruments](../objectives/11guidance-assessing.qmd): review practice of assessing risk of bias due to missing evidence in systematic reviews to inform risk-of-bias tool.[@Page2023-me]
 
-[Research the dissemination and implementation of methods](../objectives/13implementation.qmd): proportion of trials using core outcome sets.[@Matvienko-Sikar2022use]
+[Research the dissemination and implementation of methods](../objectives/13implementation.qmd): proportion of trials using core outcome sets.[@Matvienko-Sikar2022-lx]
 
 ## Guidance
 **Understanding and applying:** [to be added]  

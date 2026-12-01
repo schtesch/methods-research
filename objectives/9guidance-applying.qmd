@@ -25,7 +25,7 @@ Approaches to develop methods guidance greatly vary and include:
 
 [Consensus studies](../approaches/8consensus.qmd): guidance on factors to consider when inviting multiple interest-holder groups to research, based on Delphi;[@Parker2022factors] guidance on handling missing data in trials, based on Nominal Group Technique.[@Hussain2022development]
 
-[Reviews of applied or planned methods](../approaches/9review-applied.qmd): recommendations for the use of directed acyclic graphs.[@Tennant2021use]
+[Reviews of applied or planned methods](../approaches/9review-applied.qmd): recommendations for the use of directed acyclic graphs.[@Tennant2021-ri]
 
 [Scoping reviews of methods research](../approaches/11scoping-review.qmd): a scoping review of methods papers informed guidance on integrating qualitative methods in randomized trials of complex interventions;[@Davis2019beyond] a scoping review of methods papers informed guidance for developing core outcome sets.[@Prinsen2016how]
 

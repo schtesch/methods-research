@@ -37,6 +37,6 @@ Boundary with A9 reviews of applied or planned methods. Both examine applied stu
 [Develop guidance for understanding and applying methods](../objectives/9guidance-applying.qmd): effects of rapid-review shortcuts informed Cochrane guidance for conducting rapid reviews.[@Garritty2021cochrane]
 
 ## Guidance
-**Understanding and applying:** Sterne 2002[@Sterne2002statistical]  
+**Understanding and applying:** Sterne 2002[@Sterne2002-fi]  
 **Reporting:** [to be added]  
-**Assessing:** Moustgaard 2020[@Moustgaard2020ten]
+**Assessing:** Moustgaard 2020[@Moustgaard2020-xl]

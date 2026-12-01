@@ -15,7 +15,7 @@ This type of methods research is still rare. Examples come mostly from areas of 
 
 [Qualitative studies](../approaches/7qualitative.qmd): interviews with trial investigators to understand why they did not use existing core outcome sets.[@Hughes2022in-depth]
 
-[Reviews of applied or planned methods](../approaches/9review-applied.qmd): proportion of trials using core outcome sets.[@Matvienko-Sikar2022use]
+[Reviews of applied or planned methods](../approaches/9review-applied.qmd): proportion of trials using core outcome sets.[@Matvienko-Sikar2022-lx]
 
 ## Guidance
 **Understanding and applying:** King 2019[@King2019using]  
